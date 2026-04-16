@@ -16,7 +16,8 @@ Here are some ideas to get you started:
 -->
 
 💻 Diseñadora enfocada en experiencia de usuario y accesibilidad
-🎯 Interesada en desarrollo web y creación de productos digitales útiles 📍Zaragoza, España
+🎯 Interesada en desarrollo web y creación de productos digitales útiles 
+📍Zaragoza, España
 
 🚀 Sobre mí
 
